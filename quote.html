@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get a Free Quote | Aqua Safe Pool</title>
+    <meta name="description" content="Request a customized quote for pool safety products and services in UAE.">
+    <meta name="keywords" content="pool safety quote, get quote UAE, fences nets covers pricing">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    
+    <!-- AOS for animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon"> 
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WF2J8K4N');</script>
+    <!-- End Google Tag Manager -->
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WF2J8K4N"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="./logo.png" alt="Aqua Safe Pool Solutions">
+            </div>
+            
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                <li><a href="quote.html" class="btn quote-btn nav-link active">Get Quote</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="page-header" data-aos="fade-in">
+            <div class="container">
+                <h1>Get a Free Quote</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> <span>/</span> Get Quote
+                </div>
+            </div>
+        </div>
+
+        <div class="section content-section" data-aos="fade-up">
+            <div class="container">
+                <div class="quote-form">
+                    <h2 class="section-title">Request a Quote</h2>
+                    <p class="text-center" style="margin-bottom: 2rem;">Fill out the form below and we'll get back to you with a customized quote for your pool safety needs.</p>
+                    
+                    <form id="quoteForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="quote-name" class="form-label">Your Name</label>
+                                <input type="text" id="quote-name" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="quote-email" class="form-label">Your Email</label>
+                                <input type="email" id="quote-email" class="form-control" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="quote-phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="quote-phone" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="quote-location" class="form-label">Location</label>
+                                <select id="quote-location" class="form-control" required>
+                                    <option value="">Select Location</option>
+                                    <option value="dubai">Dubai</option>
+                                    <option value="abudhabi">Abu Dhabi</option>
+                                    <option value="sharjah">Sharjah</option>
+                                    <option value="ajman">Ajman</option>
+                                    <option value="rasalkhaimah">Ras Al Khaimah</option>
+                                    <option value="umm al quwain">Umm Al Quwain</option>
+                                    <option value="fujairah">Fujairah</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="quote-product" class="form-label">Product Interest</label>
+                                <select id="quote-product" class="form-control" required>
+                                    <option value="">Select Product</option>
+                                    <option value="fence">Pool Safety Fence</option>
+                                    <option value="net">Safety Net</option>
+                                    <option value="cover">Pool Cover</option>
+                                    <option value="maintenance">Maintenance Service</option>
+                                    <option value="construction">Pool Construction</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="quote-budget" class="form-label">Approximate Budget</label>
+                                <select id="quote-budget" class="form-control">
+                                    <option value="">Select Budget Range</option>
+                                    <option value="1000-3000">AED 1,000 - 3,000</option>
+                                    <option value="3000-6000">AED 3,000 - 6,000</option>
+                                    <option value="6000-10000">AED 6,000 - 10,000</option>
+                                    <option value="10000+">AED 10,000+</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="quote-message" class="form-label">Project Details</label>
+                            <textarea id="quote-message" class="form-control" placeholder="Please describe your pool and specific requirements..." required></textarea>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" class="btn">Submit Quote Request</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer data-aos="fade-up">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Aqua Safe</h4>
+                    <p>Providing premium pool safety solutions across the UAE with American and European certified products.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="fences.html">Pool Safety Fences</a></li>
+                        <li><a href="nets.html">Pool Safety Nets</a></li>
+                        <li><a href="covers.html">Pool Covers</a></li>
+                        <li><a href="index.html#services">Pool Maintenance</a></li>
+                        <li><a href="index.html#services">Pool Construction</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Hamriyah Free Zone, Sharjah, UAE</li>
+                        <li><i class="fas fa-phone-alt"></i> +971 55 273 7202</li>
+                        <li><i class="fas fa-envelope"></i> info@aqua-safepool.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; Copyright 2010 - 2024 Aqua Safe FZC. All Rights Reserved. | Designed by <a href="#" target="_blank">Krystal Soft Solutions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
